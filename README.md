@@ -21,7 +21,7 @@
 | Projeto | Descrição |
 | :--- | :--- |
 | **VulnScope** | Plataforma de análise de vulnerabilidades — varredura interna e externa, pontuação CVSS, relatório PDF e painel com 2FA |
-| **Bot de Vulnerabilidades** | Alertas de falhas críticas no Telegram, a partir de fontes oficiais (CISA KEV, NVD, fabricantes) |
+| **[Bot de Vulnerabilidades](https://github.com/kneptehb/bot-vulnerabilidades)** | Alertas de falhas críticas no Telegram, a partir de fontes oficiais (CISA KEV, NVD, fabricantes) |
 
 ### 🧰 Especialidades
 
